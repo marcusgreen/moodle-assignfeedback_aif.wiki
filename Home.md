@@ -18,5 +18,9 @@ Although the 4.5 AI Subsystem only ships with support for ChatGPT and Azure, it 
 
 https://github.com/marcusgreen/moodle-aiprovider_groq
 
-Creating a similar driver for Ollama would be straightforward.
+I intend to add code so it will support the mebis-lp back end which ships with support for Google gemini. 
+https://github.com/bycs-lp/moodle-local_ai_manager
 
+This will be based on the back end support I included with the AI Text question type
+
+https://github.com/marcusgreen/moodle-qtype_aitext/blob/16d307630c5d0bf4805335c361a92d2f40b4192f/question.php#L165

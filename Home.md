@@ -1,4 +1,4 @@
-This plugin is a the start of a proof of concept to allow teachers to get AI Assistance when giving feedback on submitted assignments.
+This plugin allows teachers to get AI Assistance when giving feedback on submitted assignments.
 
 The screenshots in the readme are taken from an installed copy of the code at 
 
